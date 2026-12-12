@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use or refer to this research, please cite it using the information below."
+
+title: "Ties that Bind, or Push Away: Econometric Evidence on Social Capital and Migration"
+
+type: article
+
+authors:
+  - family-names: "Pahwa"
+    given-names: "Karan"
+
+  - family-names: "Bajaj"
+    given-names: "Aishaani"
+
+year: 2026
+
+abstract: "This study examines the relationship between household social capital and non-resident household-member status in India using two rounds of the India Human Development Survey (IHDS), 2004-05 and 2011-12."
+
+keywords:
+  - social capital
+  - migration
+  - India
+  - IHDS
+  - household fixed effects
+  - panel data

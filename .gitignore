@@ -1,0 +1,18 @@
+# Stata datasets - do not upload IHDS microdata
+*.dta
+
+# Stata temporary/output files
+*.smcl
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# LaTeX temporary files
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
